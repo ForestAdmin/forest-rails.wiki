@@ -4,6 +4,8 @@
 
 In your `config/routes.rb` file, add the route of the action. In the following example, I'm adding the route `POST /admin/invoices`.
 
+**Note: The route cannot starts with /forest**
+
 Example:
 
 ```ruby
