@@ -6,7 +6,7 @@ In your `config/routes.rb` file, add the route of the action. In the following e
 
 Example:
 
-```
+```ruby
 Rails.application.routes.draw do
   mount ForestLiana::Engine => '/forest'
   # ... ... ...
@@ -19,7 +19,7 @@ end
 
 Following the same *invoices* example, create the controller file `controllers/invoices_controller.rb` with the following content:
 
-```
+```ruby
 class InvoicesController < ForestLiana::ApplicationController
 
   def generate
